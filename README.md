@@ -1,6 +1,6 @@
 # Data Science Showcase (88)
 
-I did BSc  in cs and doing data science i want to crete the portfolio do you have any ideasd
+A creative-but-simple portfolio for a BSc Computer Science graduate exploring data science.
 
 This project was built with [Lovable](https://lovable.dev).
 
