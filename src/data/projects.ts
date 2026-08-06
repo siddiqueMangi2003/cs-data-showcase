@@ -1,9 +1,9 @@
-import churnPrediction from "@/assets/projects/churn-prediction.jpg";
-import salesDashboard from "@/assets/projects/sales-dashboard.jpg";
-import movieRecommendation from "@/assets/projects/movie-recommendation.jpg";
-import taskApi from "@/assets/projects/task-api.jpg";
-import ecommerceApp from "@/assets/projects/ecommerce-app.jpg";
-import algorithmVisualizer from "@/assets/projects/algorithm-visualizer.jpg";
+import heartRisk from "@/assets/projects/heart-risk-v2.png";
+import resumeTailor from "@/assets/projects/resume-tailor-v2.png";
+import nlpClassification from "@/assets/projects/nlp-classification-v2.png";
+import patientPortal from "@/assets/projects/patient-portal-v2.png";
+import safariGame from "@/assets/projects/safari-game-v2.png";
+import biryaniRestaurant from "@/assets/projects/biryani-restaurant-v2.png";
 
 export type ProjectCategory = "all" | "data-science" | "software";
 
@@ -27,7 +27,7 @@ export const projects: Project[] = [
     description:
       "End-to-end AI web application with prediction APIs, database workflows, automated reports, and cloud-deployed machine learning services.",
     tags: ["Python", "FastAPI", "XGBoost", "Next.js"],
-    image: churnPrediction,
+    image: heartRisk,
     githubUrl: "https://github.com/siddiqueMangi2003/Heart-Attack-Risk-Prediction-Software",
     liveUrl: "https://heart-attack-risk-prediction-software.vercel.app",
   },
@@ -38,7 +38,7 @@ export const projects: Project[] = [
     description:
       "LLM-powered CV tailoring platform with structured document workflows, a FastAPI backend, and a Next.js interface deployed on AWS.",
     tags: ["Next.js", "FastAPI", "LLM APIs", "AWS"],
-    image: salesDashboard,
+    image: resumeTailor,
   },
   {
     id: "nlp-transformers",
@@ -47,7 +47,7 @@ export const projects: Project[] = [
     description:
       "Fine-tuned BERT-based transformer models for text classification and evaluated performance with accuracy, precision, recall, and F1-score.",
     tags: ["Python", "BERT", "HuggingFace", "PyTorch"],
-    image: movieRecommendation,
+    image: nlpClassification,
     githubUrl: "https://github.com/siddiqueMangi2003/natural-language-processing",
   },
   {
@@ -57,7 +57,7 @@ export const projects: Project[] = [
     description:
       "Healthcare data management backend with authentication, CRUD operations, validation, modular API routes, and automated tests.",
     tags: ["FastAPI", "Flask", "PostgreSQL", "SQLAlchemy"],
-    image: taskApi,
+    image: patientPortal,
   },
   {
     id: "safari-game",
@@ -66,7 +66,7 @@ export const projects: Project[] = [
     description:
       "Team-built Java simulation using OOP, MVC architecture, event-driven design, modular components, issue tracking, and CI/CD.",
     tags: ["Java", "FXGL", "MVC", "OOP", "CI/CD"],
-    image: ecommerceApp,
+    image: safariGame,
   },
   {
     id: "biryani-restaurant",
@@ -75,7 +75,7 @@ export const projects: Project[] = [
     description:
       "A responsive restaurant web experience focused on clear navigation, visual storytelling, and a polished customer-facing interface.",
     tags: ["React", "TypeScript", "Responsive UI", "Web Design"],
-    image: algorithmVisualizer,
+    image: biryaniRestaurant,
     githubUrl: "https://github.com/siddiqueMangi2003/Biryani-Restaurant",
   },
 ];

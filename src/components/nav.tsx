@@ -23,17 +23,20 @@ export function Nav() {
   };
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 border-b border-border/50 bg-background/80 backdrop-blur-md">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-border/60 bg-background/80 shadow-[0_8px_30px_oklch(0.2_0.04_250/0.06)] backdrop-blur-xl">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <a
           href="#"
-          className="font-serif text-xl font-semibold tracking-tight text-foreground"
+          className="flex items-center gap-3 font-serif text-lg font-semibold tracking-tight text-foreground"
           onClick={(e) => {
             e.preventDefault();
             window.scrollTo({ top: 0, behavior: "smooth" });
           }}
         >
-          Muhammad Siddique
+          <span className="grid h-9 w-9 place-items-center rounded-xl bg-foreground font-sans text-xs font-bold tracking-wider text-background shadow-sm">
+            MS
+          </span>
+          <span>Muhammad Siddique</span>
         </a>
 
         {/* Desktop nav */}

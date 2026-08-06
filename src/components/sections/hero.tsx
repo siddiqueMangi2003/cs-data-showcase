@@ -1,6 +1,5 @@
 import { Github, Linkedin, Mail, ChevronDown, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroBg from "@/assets/hero-bg.jpg";
 
 export function Hero() {
   const handleScroll = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -13,14 +12,10 @@ export function Hero() {
 
   return (
     <section className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden px-6 pt-20">
-      {/* Background image */}
-      <img
-        src={heroBg}
-        alt=""
-        className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-20"
+      <div className="hero-grid pointer-events-none absolute inset-0" aria-hidden="true" />
+      <div
+        className="pointer-events-none absolute left-1/2 top-1/3 h-96 w-96 -translate-x-1/2 rounded-full bg-primary/20 blur-3xl"
         aria-hidden="true"
-        width={1024}
-        height={1024}
       />
       <div
         className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/0 via-background/60 to-background"
@@ -28,17 +23,18 @@ export function Hero() {
       />
 
       <div className="relative z-10 mx-auto max-w-3xl text-center">
-        <span className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-muted-foreground">
+        <span className="inline-flex items-center rounded-full border border-primary/25 bg-card/75 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-primary shadow-sm backdrop-blur">
           MSc Data Science Student &amp; Software Developer
         </span>
 
         <h1 className="mt-6 font-serif text-5xl font-medium leading-[1.1] tracking-tight text-foreground sm:text-6xl lg:text-7xl">
-          Hi, I&apos;m <span className="text-primary">Muhammad Siddique</span>
+          Building useful systems at the intersection of{" "}
+          <span className="text-primary">software and data.</span>
         </h1>
 
         <p className="mt-6 text-balance text-lg leading-relaxed text-muted-foreground sm:text-xl">
-          I build backend systems, full-stack applications, and AI-powered products that turn data
-          into useful, reliable experiences.
+          I&apos;m Muhammad Siddique, a software developer and MSc Data Science student creating
+          reliable backend systems, full-stack products, and applied AI experiences.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
@@ -60,7 +56,7 @@ export function Hero() {
             href="https://github.com/siddiqueMangi2003"
             target="_blank"
             rel="noreferrer"
-            className="text-muted-foreground transition-colors hover:text-foreground"
+            className="rounded-full border border-border bg-card/70 p-3 text-muted-foreground shadow-sm transition-all hover:-translate-y-1 hover:border-primary/40 hover:text-primary"
             aria-label="GitHub"
           >
             <Github className="h-5 w-5" />
@@ -69,14 +65,14 @@ export function Hero() {
             href="https://www.linkedin.com/in/muhammad-siddique-aaa173252"
             target="_blank"
             rel="noreferrer"
-            className="text-muted-foreground transition-colors hover:text-foreground"
+            className="rounded-full border border-border bg-card/70 p-3 text-muted-foreground shadow-sm transition-all hover:-translate-y-1 hover:border-primary/40 hover:text-primary"
             aria-label="LinkedIn"
           >
             <Linkedin className="h-5 w-5" />
           </a>
           <a
             href="mailto:siddiquemangi06@gmail.com"
-            className="text-muted-foreground transition-colors hover:text-foreground"
+            className="rounded-full border border-border bg-card/70 p-3 text-muted-foreground shadow-sm transition-all hover:-translate-y-1 hover:border-primary/40 hover:text-primary"
             aria-label="Email"
           >
             <Mail className="h-5 w-5" />

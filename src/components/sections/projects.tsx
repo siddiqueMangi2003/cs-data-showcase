@@ -12,13 +12,13 @@ const categories: { value: ProjectCategory; label: string }[] = [
 export function Projects() {
   const [active, setActive] = useState<ProjectCategory>("all");
 
-  const filtered =
-    active === "all"
-      ? projects
-      : projects.filter((p) => p.category === active);
+  const filtered = active === "all" ? projects : projects.filter((p) => p.category === active);
 
   return (
-    <section id="work" className="scroll-mt-24 px-6 py-24">
+    <section
+      id="work"
+      className="scroll-mt-24 border-y border-border/60 bg-card/45 px-6 py-28 backdrop-blur-sm"
+    >
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
           <div>
@@ -29,7 +29,8 @@ export function Projects() {
               Selected work
             </h2>
             <p className="mt-3 max-w-xl text-muted-foreground">
-              A mix of data science experiments and full-stack software projects. Each one taught me something new about building reliable, useful systems.
+              Selected products across applied AI, backend engineering, data science, and
+              interactive software—built to solve concrete problems.
             </p>
           </div>
         </div>
@@ -43,7 +44,7 @@ export function Projects() {
                 "rounded-full border px-4 py-2 text-sm font-medium transition-colors",
                 active === cat.value
                   ? "border-primary bg-primary text-primary-foreground"
-                  : "border-border bg-card text-muted-foreground hover:border-primary/50 hover:text-foreground"
+                  : "border-border bg-card text-muted-foreground hover:border-primary/50 hover:text-foreground",
               )}
             >
               {cat.label}
@@ -51,7 +52,7 @@ export function Projects() {
           ))}
         </div>
 
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}

@@ -66,39 +66,39 @@
   --font-heading: "DM Serif Display", ui-serif, Georgia, serif;
   --font-body: "Fira Sans", ui-sans-serif, system-ui, sans-serif;
 
-  /* Sage & Cream palette */
-  --background: oklch(0.957 0.012 79.79);
-  --foreground: oklch(0.22 0.025 85);
-  --card: oklch(0.98 0.01 80);
-  --card-foreground: oklch(0.22 0.025 85);
-  --popover: oklch(0.98 0.01 80);
-  --popover-foreground: oklch(0.22 0.025 85);
-  --primary: oklch(0.52 0.065 139.81);
-  --primary-foreground: oklch(0.96 0.01 80);
-  --secondary: oklch(0.781 0.052 138);
-  --secondary-foreground: oklch(0.22 0.025 85);
-  --muted: oklch(0.91 0.025 130);
-  --muted-foreground: oklch(0.5 0.05 140);
-  --accent: oklch(0.91 0.025 130);
-  --accent-foreground: oklch(0.22 0.025 85);
+  /* Professional ink, teal & amber palette */
+  --background: oklch(0.975 0.008 238);
+  --foreground: oklch(0.205 0.045 255);
+  --card: oklch(0.995 0.004 238);
+  --card-foreground: oklch(0.205 0.045 255);
+  --popover: oklch(0.995 0.004 238);
+  --popover-foreground: oklch(0.205 0.045 255);
+  --primary: oklch(0.54 0.12 195);
+  --primary-foreground: oklch(0.99 0.005 220);
+  --secondary: oklch(0.94 0.025 205);
+  --secondary-foreground: oklch(0.28 0.06 220);
+  --muted: oklch(0.95 0.014 230);
+  --muted-foreground: oklch(0.48 0.04 245);
+  --accent: oklch(0.88 0.12 78);
+  --accent-foreground: oklch(0.25 0.05 255);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.7 0.03 120 / 0.25);
-  --input: oklch(0.7 0.03 120 / 0.25);
-  --ring: oklch(0.52 0.065 139.81);
-  --chart-1: oklch(0.52 0.065 139.81);
-  --chart-2: oklch(0.656 0.063 139.81);
-  --chart-3: oklch(0.781 0.052 138);
-  --chart-4: oklch(0.91 0.025 130);
-  --chart-5: oklch(0.22 0.025 85);
-  --sidebar: oklch(0.98 0.01 80);
-  --sidebar-foreground: oklch(0.22 0.025 85);
-  --sidebar-primary: oklch(0.52 0.065 139.81);
-  --sidebar-primary-foreground: oklch(0.96 0.01 80);
-  --sidebar-accent: oklch(0.91 0.025 130);
-  --sidebar-accent-foreground: oklch(0.22 0.025 85);
-  --sidebar-border: oklch(0.7 0.03 120 / 0.25);
-  --sidebar-ring: oklch(0.52 0.065 139.81);
+  --border: oklch(0.76 0.025 235 / 0.42);
+  --input: oklch(0.76 0.025 235 / 0.42);
+  --ring: oklch(0.54 0.12 195);
+  --chart-1: oklch(0.54 0.12 195);
+  --chart-2: oklch(0.55 0.13 245);
+  --chart-3: oklch(0.62 0.12 155);
+  --chart-4: oklch(0.75 0.15 78);
+  --chart-5: oklch(0.28 0.07 255);
+  --sidebar: oklch(0.995 0.004 238);
+  --sidebar-foreground: oklch(0.205 0.045 255);
+  --sidebar-primary: oklch(0.54 0.12 195);
+  --sidebar-primary-foreground: oklch(0.99 0.005 220);
+  --sidebar-accent: oklch(0.94 0.025 205);
+  --sidebar-accent-foreground: oklch(0.28 0.06 220);
+  --sidebar-border: oklch(0.76 0.025 235 / 0.42);
+  --sidebar-ring: oklch(0.54 0.12 195);
 }
 
 .dark {
@@ -147,8 +147,17 @@
 
   body {
     background-color: var(--color-background);
+    background-image:
+      radial-gradient(circle at 8% 8%, oklch(0.86 0.07 205 / 0.28), transparent 28rem),
+      radial-gradient(circle at 92% 22%, oklch(0.9 0.08 80 / 0.2), transparent 26rem);
+    background-attachment: fixed;
     color: var(--color-foreground);
     font-family: var(--font-body);
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: oklch(0.54 0.12 195 / 0.24);
   }
 
   h1,
@@ -164,5 +173,13 @@
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+
+  .hero-grid {
+    background-image:
+      linear-gradient(oklch(0.42 0.05 235 / 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, oklch(0.42 0.05 235 / 0.07) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(to bottom, black 10%, transparent 85%);
   }
 }
