@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 const navLinks = [
   { label: "Work", href: "#work" },
   { label: "About", href: "#about" },
+  { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -32,7 +33,7 @@ export function Nav() {
             window.scrollTo({ top: 0, behavior: "smooth" });
           }}
         >
-          Your Name
+          Muhammad Siddique
         </a>
 
         {/* Desktop nav */}
@@ -48,8 +49,8 @@ export function Nav() {
             </a>
           ))}
           <Button asChild size="sm">
-            <a href="#contact" onClick={(e) => handleClick(e, "#contact")}>
-              Get in touch
+            <a href="/Muhammad-Siddique-CV.pdf" download>
+              Download CV
             </a>
           </Button>
         </div>
@@ -68,7 +69,7 @@ export function Nav() {
       <div
         className={cn(
           "overflow-hidden border-t border-border/50 bg-background transition-all duration-300 ease-in-out md:hidden",
-          open ? "max-h-64 opacity-100" : "max-h-0 opacity-0"
+          open ? "max-h-64 opacity-100" : "max-h-0 opacity-0",
         )}
       >
         <div className="flex flex-col gap-4 px-6 py-4">
@@ -83,8 +84,8 @@ export function Nav() {
             </a>
           ))}
           <Button asChild size="sm" className="w-fit">
-            <a href="#contact" onClick={(e) => handleClick(e, "#contact")}>
-              Get in touch
+            <a href="/Muhammad-Siddique-CV.pdf" download>
+              Download CV
             </a>
           </Button>
         </div>

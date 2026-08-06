@@ -2,23 +2,16 @@ import { Badge } from "@/components/ui/badge";
 
 const skillGroups = [
   {
-    title: "Languages & Tools",
-    skills: ["Python", "JavaScript", "TypeScript", "SQL", "Git", "VS Code"],
+    title: "Languages",
+    skills: ["Python", "Java", "JavaScript", "TypeScript", "SQL", "C++", "PHP"],
   },
   {
-    title: "Data Science",
-    skills: [
-      "Machine Learning",
-      "Pandas",
-      "NumPy",
-      "scikit-learn",
-      "Data Visualization",
-      "Jupyter",
-    ],
+    title: "AI & Data",
+    skills: ["Machine Learning", "PyTorch", "HuggingFace", "Pandas", "scikit-learn", "LLM APIs"],
   },
   {
     title: "Software Engineering",
-    skills: ["React", "Node.js", "REST APIs", "Databases", "Testing", "DSA"],
+    skills: ["React", "Next.js", "Node.js", "FastAPI", "PostgreSQL", "Docker", "AWS"],
   },
 ];
 
@@ -36,16 +29,19 @@ export function About() {
             </h2>
             <div className="mt-6 space-y-4 text-base leading-relaxed text-muted-foreground">
               <p>
-                I recently completed a BSc in Computer Science and I&apos;m currently deepening my skills in data science. I enjoy the full journey of a project — from asking the right question and cleaning messy data, to training a model or shipping a feature in production.
+                I completed my BSc in Computer Science in 2025 and began an MSc in Data Science at
+                the University of Padova the same year. I enjoy taking projects from requirements
+                and data preparation through implementation, testing, and deployment.
               </p>
               <p>
-                My sweet spot is at the boundary between software engineering and data science: building pipelines, creating visualizations, and writing code that is both correct and clear. I&apos;m looking for roles where I can keep learning while contributing to real problems.
+                My experience spans backend services, REST APIs, databases, full-stack applications,
+                machine learning, and cloud deployment. I&apos;m especially interested in roles
+                where software engineering and data-driven systems meet.
               </p>
             </div>
-
             <div className="mt-8 grid grid-cols-3 gap-4 border-t border-border/50 pt-8">
               <div>
-                <p className="font-serif text-3xl font-medium text-foreground">6+</p>
+                <p className="font-serif text-3xl font-medium text-foreground">7+</p>
                 <p className="mt-1 text-sm text-muted-foreground">Projects</p>
               </div>
               <div>
@@ -53,12 +49,11 @@ export function About() {
                 <p className="mt-1 text-sm text-muted-foreground">Focus areas</p>
               </div>
               <div>
-                <p className="font-serif text-3xl font-medium text-foreground">BSc</p>
-                <p className="mt-1 text-sm text-muted-foreground">Computer Science</p>
+                <p className="font-serif text-3xl font-medium text-foreground">MSc</p>
+                <p className="mt-1 text-sm text-muted-foreground">Data Science</p>
               </div>
             </div>
           </div>
-
           <div className="space-y-8">
             {skillGroups.map((group) => (
               <div key={group.title}>

@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, ChevronDown } from "lucide-react";
+import { Github, Linkedin, Mail, ChevronDown, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroBg from "@/assets/hero-bg.jpg";
 
@@ -22,19 +22,23 @@ export function Hero() {
         width={1024}
         height={1024}
       />
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/0 via-background/60 to-background" aria-hidden="true" />
+      <div
+        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/0 via-background/60 to-background"
+        aria-hidden="true"
+      />
 
       <div className="relative z-10 mx-auto max-w-3xl text-center">
         <span className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-muted-foreground">
-          CS Graduate & Data Scientist
+          MSc Data Science Student &amp; Software Developer
         </span>
 
         <h1 className="mt-6 font-serif text-5xl font-medium leading-[1.1] tracking-tight text-foreground sm:text-6xl lg:text-7xl">
-          Hi, I&apos;m <span className="text-primary">Your Name</span>
+          Hi, I&apos;m <span className="text-primary">Muhammad Siddique</span>
         </h1>
 
         <p className="mt-6 text-balance text-lg leading-relaxed text-muted-foreground sm:text-xl">
-          I build clean software and turn raw data into useful insights. Whether it&apos;s a full-stack app or an end-to-end ML pipeline, I love solving problems that sit at the intersection of code and data.
+          I build backend systems, full-stack applications, and AI-powered products that turn data
+          into useful, reliable experiences.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
@@ -44,15 +48,16 @@ export function Hero() {
             </a>
           </Button>
           <Button asChild variant="outline" size="lg">
-            <a href="#contact" onClick={(e) => handleScroll(e, "#contact")}>
-              Get in touch
+            <a href="/Muhammad-Siddique-CV.pdf" download>
+              <Download className="mr-2 h-4 w-4" />
+              Download CV
             </a>
           </Button>
         </div>
 
         <div className="mt-10 flex items-center justify-center gap-5">
           <a
-            href="https://github.com"
+            href="https://github.com/siddiqueMangi2003"
             target="_blank"
             rel="noreferrer"
             className="text-muted-foreground transition-colors hover:text-foreground"
@@ -61,7 +66,7 @@ export function Hero() {
             <Github className="h-5 w-5" />
           </a>
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/muhammad-siddique-aaa173252"
             target="_blank"
             rel="noreferrer"
             className="text-muted-foreground transition-colors hover:text-foreground"
@@ -70,7 +75,7 @@ export function Hero() {
             <Linkedin className="h-5 w-5" />
           </a>
           <a
-            href="mailto:hello@example.com"
+            href="mailto:siddiquemangi06@gmail.com"
             className="text-muted-foreground transition-colors hover:text-foreground"
             aria-label="Email"
           >

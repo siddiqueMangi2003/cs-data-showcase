@@ -77,11 +77,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Your Name — Portfolio" },
-      { name: "description", content: "Portfolio of a CS graduate and data scientist showcasing software and data projects." },
-      { name: "author", content: "Your Name" },
-      { property: "og:title", content: "Your Name — Portfolio" },
-      { property: "og:description", content: "Portfolio of a CS graduate and data scientist showcasing software and data projects." },
+      { title: "Muhammad Siddique — Portfolio" },
+      {
+        name: "description",
+        content: "Portfolio of Muhammad Siddique, MSc Data Science student and software developer.",
+      },
+      { name: "author", content: "Muhammad Siddique" },
+      { property: "og:title", content: "Muhammad Siddique — Portfolio" },
+      {
+        property: "og:description",
+        content: "Software engineering, AI, and data science projects by Muhammad Siddique.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
