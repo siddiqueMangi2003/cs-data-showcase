@@ -1,5 +1,5 @@
 import { Badge } from "@/components/ui/badge";
-import { GraduationCap, ImagePlus } from "lucide-react";
+import graduationPortrait from "@/assets/graduation-portrait.jpeg";
 
 const skillGroups = [
   {
@@ -23,22 +23,15 @@ export function About() {
         <div className="grid items-start gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16">
           <div className="relative mx-auto w-full max-w-sm lg:mx-0">
             <div className="absolute -inset-4 -z-10 rounded-[2rem] bg-gradient-to-br from-primary/20 via-transparent to-accent/25 blur-2xl" />
-            <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-white/70 bg-gradient-to-br from-foreground via-foreground to-primary shadow-[0_28px_70px_oklch(0.2_0.05_250/0.22)]">
-              <div className="hero-grid absolute inset-0 opacity-25" />
-              <div className="absolute inset-x-0 top-0 h-1/2 bg-[radial-gradient(circle_at_50%_20%,oklch(0.72_0.12_195/0.35),transparent_58%)]" />
-              <div className="relative flex h-full flex-col items-center justify-center px-8 text-center text-white">
-                <div className="grid h-24 w-24 place-items-center rounded-full border border-white/20 bg-white/10 shadow-inner backdrop-blur-sm">
-                  <GraduationCap className="h-11 w-11" strokeWidth={1.5} />
-                </div>
-                <p className="mt-6 font-serif text-3xl leading-tight">Graduation portrait</p>
-                <p className="mt-3 max-w-56 text-sm leading-relaxed text-white/65">
-                  Your photograph will appear here in the final portfolio.
-                </p>
-                <span className="mt-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs font-medium uppercase tracking-[0.14em] text-white/80 backdrop-blur-sm">
-                  <ImagePlus className="h-3.5 w-3.5" />
-                  Photo placeholder
-                </span>
-              </div>
+            <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-white/70 bg-foreground shadow-[0_28px_70px_oklch(0.2_0.05_250/0.22)]">
+              <img
+                src={graduationPortrait}
+                alt="Muhammad Siddique at his graduation ceremony"
+                width={1857}
+                height={3036}
+                className="h-full w-full object-cover object-[center_56%]"
+              />
+              <div className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-foreground/85 via-foreground/20 to-transparent" />
               <div className="absolute inset-x-5 bottom-5 flex items-center justify-between rounded-2xl border border-white/15 bg-foreground/60 px-4 py-3 text-xs text-white/80 backdrop-blur-lg">
                 <span>BSc Computer Science</span>
                 <span className="font-semibold text-accent">2025</span>
@@ -46,7 +39,7 @@ export function About() {
             </div>
             <div className="mx-auto mt-5 flex w-fit items-center gap-2 rounded-full border border-border bg-card/80 px-4 py-2 text-xs text-muted-foreground shadow-sm backdrop-blur">
               <span className="h-2 w-2 rounded-full bg-primary" />
-              Replaceable with one portrait file later
+              ELTE alumni · MSc Data Science student
             </div>
           </div>
 

@@ -1,0 +1,24 @@
+<svg width="1586" height="1000" viewBox="0 0 1586 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1586" height="1000" fill="#0C1C32"/>
+  <circle cx="1330" cy="130" r="365" fill="#00A9A5" fill-opacity=".18"/>
+  <circle cx="230" cy="890" r="335" fill="#F6AE3D" fill-opacity=".14"/>
+  <g opacity=".18" stroke="#A7E9E5"><path d="M0 178H1586M0 356H1586M0 534H1586M0 712H1586M264 0V1000M528 0V1000M792 0V1000M1056 0V1000M1320 0V1000"/></g>
+  <rect x="202" y="164" width="565" height="672" rx="38" fill="#132B47" stroke="#67DDD7" stroke-opacity=".5" stroke-width="3"/>
+  <rect x="256" y="218" width="457" height="564" rx="24" fill="#F4FCFC"/>
+  <rect x="304" y="272" width="361" height="361" rx="14" fill="#0C1C32"/>
+  <path d="M342 310H438V342H374V406H342V310ZM527 310H623V406H591V342H527V310ZM342 497H374V561H438V593H342V497ZM591 497H623V593H527V561H591V497Z" fill="#67DDD7"/>
+  <path d="M400 374H460V434H400V374ZM490 374H550V434H490V374ZM400 464H460V524H400V464ZM490 464H550V524H490V464Z" fill="#F6AE3D"/>
+  <rect x="304" y="677" width="196" height="20" rx="10" fill="#132B47"/>
+  <rect x="304" y="717" width="275" height="16" rx="8" fill="#89A0B8"/>
+  <g transform="translate(920 236)">
+    <path d="M180 0C80 0 0 80 0 180V428C0 483 45 528 100 528H260C315 528 360 483 360 428V180C360 80 280 0 180 0Z" fill="#1C3B5B" stroke="#67DDD7" stroke-width="4"/>
+    <rect x="84" y="92" width="192" height="138" rx="16" fill="#0C1C32"/>
+    <path d="M141 276H219L191 361H139L162 307H141V276Z" fill="#F6AE3D"/>
+    <path d="M130 429H230" stroke="#67DDD7" stroke-width="14" stroke-linecap="round"/>
+    <path d="M361 178C454 181 498 246 489 332C484 375 458 412 419 432" stroke="#67DDD7" stroke-width="19" stroke-linecap="round"/>
+    <circle cx="411" cy="439" r="32" fill="#F6AE3D"/>
+  </g>
+  <path d="M799 543C852 477 896 456 953 456" stroke="#67DDD7" stroke-width="6" stroke-linecap="round" stroke-dasharray="12 18"/>
+  <circle cx="799" cy="543" r="14" fill="#F6AE3D"/><circle cx="953" cy="456" r="14" fill="#67DDD7"/>
+  <text x="202" y="924" fill="#F4FCFC" font-family="Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="4">QR RECOVERY AUTOMATION</text>
+</svg>

@@ -4,6 +4,7 @@ import nlpClassification from "@/assets/projects/nlp-classification-v2.png";
 import patientPortal from "@/assets/projects/patient-portal-v2.png";
 import safariGame from "@/assets/projects/safari-game-v2.png";
 import biryaniRestaurant from "@/assets/projects/biryani-restaurant-v2.png";
+import tapElectricQrRecovery from "@/assets/projects/tap-electric-qr-recovery.svg";
 
 export type ProjectCategory = "all" | "data-science" | "software";
 
@@ -20,6 +21,16 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    id: "tap-electric-qr-recovery",
+    title: "Tap Electric QR Recovery",
+    category: "data-science",
+    description:
+      "Automated EV charger QR recovery service that combines image-quality analysis, OpenCV and ZXing decoding, TrOCR fallback, GPS matching, and verified data collection.",
+    tags: ["Python", "FastAPI", "OpenCV", "TrOCR", "PostgreSQL"],
+    image: tapElectricQrRecovery,
+    githubUrl: "https://github.com/siddiqueMangi2003/tap-electric-qr-recovery",
+  },
   {
     id: "heart-attack-risk",
     title: "Heart Attack Risk Prediction",
