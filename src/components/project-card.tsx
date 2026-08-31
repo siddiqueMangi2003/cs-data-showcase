@@ -1,6 +1,8 @@
 import {
   BrainCircuit,
+  ExternalLink,
   FileSearch,
+  Github,
   HeartPulse,
   QrCode,
   ReceiptText,
