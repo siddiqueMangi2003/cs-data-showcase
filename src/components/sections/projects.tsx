@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 
 const categories: { value: ProjectCategory; label: string }[] = [
   { value: "all", label: "All work" },
+  { value: "automation", label: "Automation" },
   { value: "data-science", label: "Data Science" },
   { value: "software", label: "Software / CS" },
 ];
